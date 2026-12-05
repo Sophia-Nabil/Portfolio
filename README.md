@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Sophia Nabil · Front-end Engineer Portfolio
 
 A static React portfolio with website and e-commerce project walkthroughs.
@@ -32,3 +33,7 @@ Use `npm run build` to create a fresh production copy in `dist/`.
 4. Get the live link from the workflow or the Pages settings.
 
 The deploy workflow builds the source with Node 22.
+=======
+# Portfolio
+Sophia Nabil’s front-end developer portfolio, built with React and Vite. It features nine project case studies, live demos, and a downloadable CV
+>>>>>>> 53e1862698d22f9e37101b0ee786b92488fb26bf
